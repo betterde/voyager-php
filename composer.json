@@ -1,0 +1,25 @@
+{
+    "name": "betterde/voyager",
+    "description": "A Composer package wrapper for the Voyager PHP extension, providing runtime function and method redefinition APIs for debugging, hot-fixing, instrumentation, and live system diagnostics.",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.1",
+        "ext-voyager": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Betterde\\Voyager\\": "src/"
+        },
+        "files": [
+            "stubs/voyager_functions.php"
+        ]
+    },
+    "authors": [
+        {
+            "name": "George King",
+            "email": "george@betterde.com"
+        }
+    ],
+    "minimum-stability": "dev"
+}
