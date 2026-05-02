@@ -1,6 +1,6 @@
 # Voyager PHP Wrapper
 
-Voyager PHP Wrapper is a Composer package for the `voyager` PHP extension. It
+Voyager PHP Wrapper is a Composer package for the [voyager](https://github.com/betterde/voyager) PHP extension. It
 adds auto-loadable PHP stubs and a small object-oriented facade around the native
 runtime function and method redefinition APIs.
 
@@ -12,6 +12,12 @@ the native functions:
 
 This package exposes those functions to Composer projects and provides
 `Betterde\Voyager\Debug` for a cleaner call style.
+
+## How It Works
+
+<p align="center">
+  <img src="./assets/how-voyager-works.png" alt="How Voyager replaces code with Zend HashTables" width="100%">
+</p>
 
 ## Features
 
@@ -28,7 +34,7 @@ This package exposes those functions to Composer projects and provides
 
 - PHP 8.1 or higher
 - Composer
-- The `voyager` PHP extension installed and enabled
+- The [voyager](https://github.com/betterde/voyager) PHP extension installed and enabled
 
 The Composer package requires `ext-voyager`, so `composer install` will fail if
 the extension is not available to the PHP binary Composer is using.
@@ -293,11 +299,3 @@ debugging, diagnostics, instrumentation, and emergency hot-fix tool.
 └── stubs/
     └── voyager_functions.php
 ```
-
-## License
-
-MIT
-
-## Author
-
-George King <george@betterde.com>
